@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Ticket - Bus Pass</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h1>🚍 BusPass Cloud</h1>
+
+    <div>
+        <a href="/">Home</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="container center">
+
+    <div class="card" style="width:400px;">
+        <h2>Book Ticket</h2>
+
+        <form method="POST">
+
+            <select name="source" required>
+                <option value="">Select Source</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Vijayawada">Vijayawada</option>
+                <option value="Visakhapatnam">Visakhapatnam</option>
+            </select>
+
+            <br><br>
+
+            <select name="destination" required>
+                <option value="">Select Destination</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Vijayawada">Vijayawada</option>
+                <option value="Visakhapatnam">Visakhapatnam</option>
+            </select>
+
+            <br><br>
+
+            <input
+                type="number"
+                name="tickets"
+                placeholder="Number of Tickets"
+                min="1"
+                required
+            >
+
+            <br><br>
+
+            <button type="submit">
+                🚍 Book Now
+            </button>
+
+        </form>
+
+        <p style="margin-top:15px; color:#cbd5e1;">
+            Price: ₹50 per ticket
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
